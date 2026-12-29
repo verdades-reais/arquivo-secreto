@@ -2,94 +2,373 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0E0E10">
 <title>Arquivo Secreto · Casos reais que ninguém te contou</title>
+<link rel="icon" href="img/icone-64.webp" type="image/webp">
 <script src="https://luiz100x.github.io/rastreador/r.js" data-medir="https://ijgiuailawfjhundgosr.supabase.co/functions/v1/medir" data-proprios="verdades-reais.github.io" defer></script>
+<script>
+window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};
+if(!/^(localhost|127\.|$)/.test(location.hostname)){var s=document.createElement("script");s.async=1;s.src="https://www.clarity.ms/tag/zx5na8tsgk";document.head.appendChild(s)}
+document.documentElement.className="js";
+</script>
 <style>
-:root{--bg:#0E0E10;--card:#1A1A1F;--card2:#24242B;--ouro:#E2B857;--txt:#F4F1EA;--mut:#9A97A0}
+:root{--bg:#0E0E10;--card:#1A1A1F;--card2:#24242B;--ouro:#E2B857;--ouro2:#C9A24A;--papel:#E8DCC0;--papel2:#D9C9A6;--tinta:#1C1A17;--verm:#A3201C;--txt:#F4F1EA;--mut:#A9A6AE;
+--serif:"Playfair Display",Georgia,"Times New Roman",serif;--maq:"Courier Prime","Courier New",Courier,monospace}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-body{background:var(--bg);color:var(--txt);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-.w{max-width:480px;margin:0 auto;padding:22px 16px 120px}
-.mono{display:inline-block;background:var(--card2);color:var(--ouro);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:8px;padding:6px 10px}
-h1{font-size:30px;line-height:1.12;font-weight:800;margin:14px 0 12px}
-h2{font-size:23px;line-height:1.2;font-weight:800;margin:36px 0 14px}
+body{background:var(--bg);color:var(--txt);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main,footer{overflow-x:clip}
+img{display:block;max-width:100%}
+.w{max-width:480px;margin:0 auto;padding:0 18px}
+section{position:relative;padding:52px 0 8px}
+h1,h2,h3{font-family:var(--serif);line-height:1.13;letter-spacing:-.01em}
+h1{font-size:clamp(27px,7.8vw,35px);margin:6px 0 8px}
+h2{font-size:clamp(25px,7vw,31px);margin-bottom:12px}
 p{margin-bottom:12px}
-.sub{color:var(--mut);font-size:17px}
-.carimbo{display:none}
-.cta{display:block;text-align:center;background:var(--ouro);color:#111;text-decoration:none;font-weight:800;font-size:17px;padding:18px;border-radius:16px;margin:20px 0 8px}
+.mut{color:var(--mut)}
+.rot{font:700 12px/1.3 var(--maq);letter-spacing:.14em;text-transform:uppercase;color:var(--ouro);margin-bottom:8px}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:15px 18px;border-radius:14px;background:linear-gradient(180deg,#EDC96E,var(--ouro2));color:#15120A;font-weight:800;font-size:17px;text-align:center;text-decoration:none;position:relative;overflow:hidden;box-shadow:0 8px 26px rgba(226,184,87,.22)}
 .cta:active{transform:scale(.98)}
-.mini{text-align:center;font-size:13px;color:var(--mut)}
-.passos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.passo{background:var(--card);border-radius:18px;padding:16px;font-size:14px;color:var(--mut);line-height:1.4}
-.passo b{color:var(--txt);font-size:16px;display:block;margin-bottom:4px}
-.passo .e{font-size:28px;display:block;margin-bottom:8px}
-.casos{list-style:none;display:grid;gap:8px}
-.casos li{background:var(--card);border-radius:16px;padding:14px 16px;font-size:16px;font-weight:600;display:flex;align-items:center;gap:12px}
-.casos li span{width:40px;height:40px;border-radius:12px;background:var(--card2);display:grid;place-items:center;font-size:20px;flex-shrink:0}
-.lacrado{opacity:.6}
-.preco{background:linear-gradient(135deg,#2B2315,#15151A);border:1px solid #3a3222;border-radius:22px;padding:24px;text-align:center;margin-top:30px}
-.preco .por{font-size:46px;font-weight:900;color:var(--ouro);line-height:1.1;margin:8px 0}
-.gar{background:var(--card);border-radius:18px;padding:18px;margin-top:14px;font-size:15px;color:var(--mut)}.gar b{color:var(--txt)}
-details{background:var(--card);border-radius:16px;padding:16px;margin-bottom:8px}
-summary{font-weight:700;cursor:pointer;list-style:none}summary::after{content:"+";float:right;color:var(--ouro);font-weight:800}
+.cta::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);animation:brilho 3.8s ease-in-out infinite}
+@keyframes brilho{0%,68%{left:-60%}100%{left:130%}}
+.mini{font-size:13px;color:var(--mut);text-align:center;margin-top:8px}
+.carimbo{display:inline-block;font:700 14px/1 var(--maq);letter-spacing:.14em;color:var(--verm);border:2.5px solid var(--verm);border-radius:4px;padding:6px 9px;transform:rotate(-11deg);background:rgba(232,220,192,.88)}
+.carimbo.verde{color:#146b39;border-color:#146b39}
+
+/* dobra */
+.dobra{padding:0;min-height:100svh;display:flex;flex-direction:column}
+.dobra .w{width:100%;flex:1;display:flex;flex-direction:column;padding-bottom:14px}
+.topo{display:flex;align-items:center;gap:8px;padding:12px 0 4px;font:700 13px var(--serif);letter-spacing:.16em;color:var(--ouro)}
+.topo img{border-radius:6px}
+.sub{color:#D9D5CC;font-size:15.5px;line-height:1.42;margin:0}
+.mesa{flex:1;min-height:140px;max-height:360px;position:relative;margin:10px 0 12px;perspective:900px}
+.foto{position:absolute;top:50%;left:50%;height:88%;aspect-ratio:4/5;border-radius:10px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.65);transform:translate(-50%,-50%)}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto.e{animation:abreE .9s .5s cubic-bezier(.2,.8,.2,1) both}
+.foto.d{animation:abreD .9s .5s cubic-bezier(.2,.8,.2,1) both}
+.foto.c{height:100%;animation:sobeC .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes abreE{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-104%,-47%) rotate(-10deg)}}
+@keyframes abreD{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(4%,-47%) rotate(10deg)}}
+.foto.e{transform:translate(-104%,-47%) rotate(-10deg)}.foto.d{transform:translate(4%,-47%) rotate(10deg)}
+@keyframes sobeC{from{transform:translate(-50%,-38%) scale(.94)}to{transform:translate(-50%,-50%)}}
+@keyframes bate{from{opacity:0;transform:rotate(-11deg) scale(2.6)}to{opacity:1;transform:rotate(-11deg)}}
+@media(max-height:600px){h1{font-size:24px}.sub{font-size:14px}.topo{padding-top:8px}.mesa{min-height:110px;margin:8px 0}}
+
+/* fita entre blocos */
+.fita{height:34px;margin:40px -10px 0;background:repeating-linear-gradient(-45deg,var(--ouro) 0 14px,#15120A 14px 28px);transform:rotate(-2.2deg);opacity:.92;display:flex;align-items:center;overflow:hidden}
+.fita span{white-space:nowrap;background:#15120A;color:var(--ouro);font:700 12px var(--maq);letter-spacing:.2em;padding:4px 0;animation:corre 24s linear infinite}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* passos: celular preso enquanto rola */
+.historia{padding:52px 0 0}
+.js .historia .trilho{height:340vh}
+.preso{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:10px 0}
+.cel{width:min(270px,70vw,calc((100svh - 190px)*.56));aspect-ratio:9/16;margin:0 auto;background:#050506;border-radius:30px;padding:8px;box-shadow:0 0 0 1.5px #2f2f37,0 20px 50px rgba(0,0,0,.6)}
+.tela{position:relative;height:100%;border-radius:23px;overflow:hidden;background:#141418;font-size:clamp(9.5px,1.9svh,13px)}
+.tl{position:absolute;inset:0;padding:12% 8% 8%;display:flex;flex-direction:column;opacity:0;transform:translateX(34%) rotate(3deg);transition:opacity .45s,transform .55s cubic-bezier(.2,.8,.2,1)}
+.tl.on{opacity:1;transform:none}.tl.foi{transform:translateX(-30%) rotate(-3deg)}
+.tl h4{font:700 1.45em/1.15 var(--serif);margin-bottom:.7em}
+.folha{background:var(--papel);color:var(--tinta);border-radius:4px 12px 9px 9px;padding:9%;flex:1;font:1em/1.55 var(--maq);position:relative;overflow:hidden}
+.folha b{font:700 1.5em/1.12 var(--serif);display:block;margin-bottom:.6em}
+.folha .carimbo{position:absolute;right:8%;bottom:8%;font-size:1em}
+.lt{margin-left:3%;border-left:2px solid var(--verm);padding-left:9%}
+.lt div{position:relative;margin-bottom:1.1em;color:#D9D5CC;line-height:1.3}
+.lt div::before{content:"";position:absolute;left:-13%;top:.3em;width:.7em;height:.7em;border-radius:50%;background:var(--verm)}
+.lt strong{display:block;color:var(--txt)}
+.tl.on .lt div{animation:entra .5s both}.tl.on .lt div:nth-child(2){animation-delay:.15s}.tl.on .lt div:nth-child(3){animation-delay:.3s}
+@keyframes entra{from{opacity:0;transform:translateX(14px)}}
+.selo{align-self:flex-start;background:var(--card2);color:var(--ouro);border-radius:6px;padding:.3em .7em;margin:0 0 .5em;font-weight:700;font-size:.95em}
+.op{background:var(--card);border:1.5px solid #33333c;border-radius:10px;padding:.9em 1em;margin-bottom:.7em;font-weight:700}
+.tl.on .op:nth-of-type(2){animation:marca .5s .8s both}
+@keyframes marca{to{border-color:var(--ouro);background:#2b2416}}
+.borrado{filter:blur(4px);user-select:none}
+.tl.on .folha .carimbo{animation:bate .45s .5s both}
+.abas{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.abas button{font:700 12.5px/1.15 inherit;font-family:inherit;color:var(--mut);background:var(--card);border:1px solid #2b2b33;border-radius:10px;min-height:44px;cursor:pointer;position:relative;overflow:hidden}
+.abas button[aria-selected=true]{color:#15120A;background:var(--ouro);border-color:var(--ouro)}
+.leg{text-align:center;font-size:15px;line-height:1.35;min-height:2.7em;margin:0;color:#D9D5CC}
+
+/* teste */
+.caso{background:var(--papel);color:var(--tinta);border-radius:6px 16px 14px 14px;padding:22px 18px;margin-top:20px;position:relative;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.caso::before{content:"CASO Nº 03";position:absolute;left:0;top:-24px;background:var(--papel);font:700 12px var(--maq);letter-spacing:.1em;padding:6px 14px;border-radius:8px 8px 0 0}
+.caso h3{font-size:23px;margin-bottom:12px}
+.caso p{font:15.5px/1.55 var(--maq)}
+.caso .ops{display:grid;gap:9px}
+.caso button{font:700 16px/1.2 inherit;font-family:inherit;min-height:50px;border-radius:10px;border:1.5px solid var(--tinta);background:transparent;color:var(--tinta);cursor:pointer}
+.caso button.certa{background:var(--tinta);color:var(--papel)}
+.caso button.errada{opacity:.45;text-decoration:line-through}
+.res{display:none;margin-top:16px;border-top:1px dashed rgba(0,0,0,.35);padding-top:14px}
+.feito .res{display:block;animation:entra .5s both}
+.res .carimbo{margin-bottom:12px}
+.bando{height:120px;position:relative;margin:4px 0 8px;overflow:hidden}
+.bando i{position:absolute;width:9px;height:4px;border:solid var(--tinta);border-width:2px 0 0;border-radius:50% 50% 0 0;opacity:0}
+.feito .bando i{animation:voa .7s both}
+@keyframes voa{from{opacity:0;transform:translateY(16px) scale(.3)}to{opacity:.85}}
+.conta{font:700 30px/1 var(--serif);text-align:center;margin-bottom:8px}
+
+/* capas */
+.capas{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px calc(50% - 105px) 22px;scrollbar-width:none;margin:0 -18px}
+.capas::-webkit-scrollbar{display:none}
+.capas figure{flex:0 0 210px;scroll-snap-align:center;transition:transform .35s,opacity .35s}
+.js .capas figure{transform:scale(.88) rotate(-2deg);opacity:.55}
+.js .capas figure.meio{transform:none;opacity:1}
+.capas img{width:210px;height:auto;border-radius:12px}
+.capas figcaption{font-size:14px;font-weight:700;text-align:center;line-height:1.3;margin-top:9px}
+.prox{border:1.5px dashed var(--ouro2);border-radius:12px;padding:14px 16px;font-weight:700;display:flex;gap:12px;align-items:center}
+
+/* oferta */
+.dossie{background:linear-gradient(160deg,#2B2315,#17171C);border:1px solid #4a3d22;border-radius:20px;padding:24px 18px;text-align:center}
+.dossie ul{list-style:none;text-align:left;margin:6px 0 18px}
+.dossie li{padding:11px 0 11px 30px;border-bottom:1px dashed #4a3d22;position:relative;font-size:16px}
+.dossie li::before{content:"✓";position:absolute;left:4px;color:var(--ouro);font-weight:800}
+.js .dossie li{opacity:0;transform:translateX(-16px);transition:.45s}
+.js .vis .dossie li{opacity:1;transform:none}
+.vis li:nth-child(2){transition-delay:.1s}.vis li:nth-child(3){transition-delay:.2s}.vis li:nth-child(4){transition-delay:.3s}.vis li:nth-child(5){transition-delay:.4s}
+.valor{font:700 54px/1.05 var(--serif);color:var(--ouro);margin:4px 0}
+.gar{display:flex;gap:14px;background:var(--card);border-radius:16px;padding:18px;margin-top:14px;font-size:15px;color:var(--mut)}
+.gar b{color:var(--txt)}
+.sete{flex:0 0 54px;height:54px;border:2px solid var(--ouro);border-radius:50%;display:grid;place-items:center;font:700 24px var(--serif);color:var(--ouro)}
+details{background:var(--card);border-radius:14px;margin-bottom:8px}
+summary{list-style:none;cursor:pointer;font-weight:700;padding:16px 44px 16px 16px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:16px;top:12px;color:var(--ouro);font-size:22px}
 details[open] summary::after{content:"–"}
-details p{margin:10px 0 0;font-size:15px;color:var(--mut)}
-.fixo{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(env(safe-area-inset-bottom) + 14px);background:linear-gradient(transparent,var(--bg) 35%)}
-.fixo a{max-width:448px;margin:0 auto}
+details p{padding:0 16px 14px;margin:0;color:var(--mut);font-size:15.5px}
+details[open] p{animation:entra .35s}
+.fecho{text-align:center}
+.fecho .cta{margin-top:18px}
+footer{text-align:center;font-size:13px;color:var(--mut);padding:30px 18px 110px}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.js .rv.vis{opacity:1;transform:none}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(14,14,16,.96);border-top:1px solid #292930;transform:translateY(110%);visibility:hidden;transition:transform .35s,visibility .35s}
+.barra.on{transform:none;visibility:visible}
+.barra .cta{max-width:448px;margin:0 auto;min-height:50px;padding:12px}
+
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .js .rv,.js .dossie li{opacity:1;transform:none}
+ .js .historia .trilho{height:auto}.preso{position:static;height:auto}
+ .feito .bando i{opacity:.85}
+}
 </style>
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zx5na8tsgk");</script>
 </head>
 <body>
+<main>
+
+<section class="dobra" id="topo">
 <div class="w">
-<span class="mono">Do canal Verdades Reais</span>
-<h1>O vídeo acaba na melhor parte. Aqui você abre o arquivo inteiro. 🗂️</h1>
-<p class="sub">Casos reais, com prova e fonte. E antes do fim, você dá o seu palpite.</p>
-<span class="carimbo">CONFIDENCIAL</span>
-<a class="cta" href="https://pay.cakto.com.br/xa4t4ze_1525145?src=topo">Quero abrir os arquivos</a>
-<p class="mini">Acesso na hora, direto no celular. Sem baixar nada.</p>
-
-<h2>Não é e-book. É investigação.</h2>
-<div class="passos">
-<div class="passo"><span class="e">📖</span><b>Abra o caso</b>Tudo que não coube em 60 segundos.</div>
-<div class="passo"><span class="e">🔎</span><b>Veja as provas</b>Linha do tempo e fontes reais.</div>
-<div class="passo"><span class="e">🎯</span><b>Dê o palpite</b>3 perguntas antes do fim.</div>
-<div class="passo"><span class="e">🔓</span><b>A revelação</b>O detalhe que ninguém espera.</div>
+  <div class="topo"><img src="img/icone-64.webp" width="24" height="24" alt="">ARQUIVO SECRETO</div>
+  <p class="rot">Do canal Verdades Reais</p>
+  <h1>O vídeo acaba na melhor parte. Aqui você abre o arquivo inteiro.</h1>
+  <p class="sub">Casos reais, com prova e fonte. E antes do fim, você dá o seu palpite.</p>
+  <div class="mesa" aria-hidden="true">
+    <div class="foto e"><img src="img/caso-01.webp" alt="" width="400" height="500"></div>
+    <div class="foto d"><img src="img/caso-07.webp" alt="" width="400" height="500"></div>
+    <div class="foto c"><img src="img/caso-03.webp" alt="" width="400" height="500" fetchpriority="high"></div>
+  </div>
+  <a class="cta" href="https://pay.cakto.com.br/xa4t4ze_1525145?src=topo" data-lugar="principal-topo">Quero abrir os arquivos</a>
+  <p class="mini">Acesso na hora, direto no celular. Sem baixar nada.</p>
 </div>
+</section>
 
-<h2>Os arquivos já liberados</h2>
-<ul class="casos">
-<li><span>☕</span>O café que dava pena de morte</li>
-<li><span>🥃</span>Dois copos de absinto</li>
-<li><span>🐦</span>60 pássaros, 200 milhões</li>
-<li><span>🐍</span>A cobra que calou uma ilha</li>
-<li><span>✈️</span>Compre um aspirador, ganhe uma viagem</li>
-<li><span>🎲</span>O guardião do jogo</li>
-<li><span>🚢</span>A frota de submarinos da Pepsi</li>
-<li><span>🍕</span>Duas pizzas, 10 mil bitcoins</li>
-<li class="lacrado"><span>🔒</span>+1 arquivo novo toda semana no seu e-mail</li>
-</ul>
+<div class="fita" aria-hidden="true"><span>&nbsp;PROVAS · FONTES · PALPITE · REVELAÇÃO · PROVAS · FONTES · PALPITE · REVELAÇÃO ·&nbsp;PROVAS · FONTES · PALPITE · REVELAÇÃO · PROVAS · FONTES · PALPITE · REVELAÇÃO ·&nbsp;</span></div>
 
-<h2>Para quem é</h2>
-<p>Para quem vê um vídeo do Verdades Reais e pensa: "tá, mas e depois?"</p><p>Tudo real. Nada de lenda: cada caso traz as fontes.</p>
+<section class="historia" id="como">
+  <div class="w">
+    <p class="rot">Como é por dentro</p>
+    <h2>Não é e-book. É investigação.</h2>
+    <p class="mut">Role a tela e acompanhe um caso sendo aberto.</p>
+  </div>
+  <div class="trilho" id="trilho">
+    <div class="preso">
+      <div class="w" style="width:100%">
+        <div class="cel" aria-hidden="true"><div class="tela">
+          <div class="tl on">
+            <div class="folha"><b>60 pássaros, 200 milhões</b>Em 1890, um homem abriu umas gaiolas em Nova York por amor a um livro. Ele não fazia ideia do que estava soltando no continente inteiro.<span class="carimbo">ABERTO</span></div>
+          </div>
+          <div class="tl">
+            <h4>As provas</h4>
+            <span class="selo">Smithsonian Magazine</span><span class="selo">Wikipédia</span>
+            <div class="lt"><div><strong>1890</strong>Cerca de 60 estorninhos soltos no Central Park</div><div><strong>1891</strong>Mais cerca de 40</div><div><strong>Anos seguintes</strong>Os primeiros ninhos</div></div>
+          </div>
+          <div class="tl">
+            <h4>Seu palpite</h4>
+            <p class="mut">Quantos ele soltou ao todo?</p>
+            <div class="op">Cerca de 10</div><div class="op">Cerca de 100</div><div class="op">Cerca de mil</div>
+          </div>
+          <div class="tl">
+            <h4>A revelação</h4>
+            <div class="folha"><div class="borrado">O detalhe que ninguém espera fica guardado aqui e só aparece depois do seu palpite, com a fonte.</div><span class="carimbo">REVELADO</span></div>
+          </div>
+        </div></div>
+      </div>
+      <div class="w" style="width:100%">
+        <p class="leg" id="leg" aria-live="polite"><b>Abra o caso.</b> Tudo que não coube em 60 segundos.</p>
+        <div class="abas" role="tablist" aria-label="Passos de um caso" style="margin-top:8px">
+          <button role="tab" aria-selected="true">1. Caso</button><button role="tab" aria-selected="false">2. Provas</button><button role="tab" aria-selected="false">3. Palpite</button><button role="tab" aria-selected="false">4. Fim</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<div class="preco">
-<div class="mono">Acesso completo</div>
-<div class="por">R$ 12,90</div>
-<p class="mini">Pagamento único. Sem mensalidade.</p>
-<a class="cta" href="https://pay.cakto.com.br/xa4t4ze_1525145?src=preco">Quero abrir os arquivos</a>
+<section id="teste" class="rv">
+<div class="w">
+  <p class="rot">Sua vez</p>
+  <h2>Tente antes de pagar</h2>
+  <p class="mut" style="margin-bottom:34px">Uma pergunta de verdade, tirada de um dos arquivos.</p>
+  <div class="caso" id="caso">
+    <h3>Ele só abriu umas gaiolas no parque</h3>
+    <p>Nova York, 1890. No Central Park, um homem chamado Eugene Schieffelin abre gaiolas cheias de estorninhos, um pássaro que até ali não vivia na América.</p>
+    <p><b>Quantos ele soltou, somando os dois anos?</b></p>
+    <div class="ops"><button>Cerca de 10</button><button data-certa>Cerca de 100</button><button>Cerca de mil</button></div>
+    <div class="res" aria-live="polite">
+      <span class="carimbo verde" id="veredito"></span>
+      <p>Cerca de 60 em 1890 e mais cerca de 40 no ano seguinte.</p>
+      <div class="bando" id="bando" aria-hidden="true"></div>
+      <div class="conta" id="conta">100</div>
+      <p style="text-align:center">E hoje são cerca de <b>200 milhões</b>. Por que ele fez isso, e o que aconteceu depois, está no arquivo.</p>
+      <p style="font-size:12.5px;margin:0">Fontes: Smithsonian Magazine · Wikipédia, Eugene Schieffelin</p>
+    </div>
+  </div>
+  <a class="cta" style="margin-top:18px" href="https://pay.cakto.com.br/xa4t4ze_1525145?src=teste" data-lugar="principal-teste">Quero ver como termina</a>
 </div>
+</section>
 
-<div class="gar"><b>🛡 Garantia de 7 dias.</b> Abriu, não gostou, pede o dinheiro de volta dentro de 7 dias. Simples assim.</div>
-
-<h2>Dúvidas</h2>
-<details><summary>Como recebo?</summary><p>Logo depois do pagamento, chega no seu e-mail o link do Arquivo. Abre no celular, como um app.</p></details>
-<details><summary>Precisa baixar alguma coisa?</summary><p>Não. Abre no navegador. Se quiser, dá para colocar o ícone na tela inicial.</p></details>
-<details><summary>As histórias são reais mesmo?</summary><p>Sim. Cada caso tem as fontes no fim, para você conferir com os próprios olhos.</p></details>
-<details><summary>Tem mensalidade?</summary><p>Não. Você paga uma vez e recebe os casos novos de presente, toda semana, por e-mail.</p></details>
-
-<div class="fixo"><a class="cta" href="https://pay.cakto.com.br/xa4t4ze_1525145?src=fixo">Quero abrir os arquivos · R$ 12,90</a></div>
-<p class="mini">Verdades Reais · casos reais, com fonte</p>
+<section id="casos" class="rv">
+<div class="w">
+  <p class="rot">Gaveta aberta</p>
+  <h2>Os arquivos já liberados</h2>
+  <p class="mut">8 casos. Arraste para o lado.</p>
+  <div class="capas" id="capas">
+    <figure class="meio"><img src="img/caso-01.webp" width="400" height="500" loading="lazy" alt="Capa do caso 1"><figcaption>O café que dava pena de morte</figcaption></figure>
+    <figure><img src="img/caso-02.webp" width="400" height="500" loading="lazy" alt="Capa do caso 2"><figcaption>Dois copos de absinto</figcaption></figure>
+    <figure><img src="img/caso-03.webp" width="400" height="500" loading="lazy" alt="Capa do caso 3"><figcaption>60 pássaros, 200 milhões</figcaption></figure>
+    <figure><img src="img/caso-04.webp" width="400" height="500" loading="lazy" alt="Capa do caso 4"><figcaption>A cobra que calou uma ilha</figcaption></figure>
+    <figure><img src="img/caso-05.webp" width="400" height="500" loading="lazy" alt="Capa do caso 5"><figcaption>Compre um aspirador, ganhe uma viagem</figcaption></figure>
+    <figure><img src="img/caso-06.webp" width="400" height="500" loading="lazy" alt="Capa do caso 6"><figcaption>O guardião do jogo</figcaption></figure>
+    <figure><img src="img/caso-07.webp" width="400" height="500" loading="lazy" alt="Capa do caso 7"><figcaption>A frota de submarinos da Pepsi</figcaption></figure>
+    <figure><img src="img/caso-08.webp" width="400" height="500" loading="lazy" alt="Capa do caso 8"><figcaption>Duas pizzas, 10 mil bitcoins</figcaption></figure>
+  </div>
+  <div class="prox"><span aria-hidden="true">🔒</span>+1 arquivo novo toda semana no seu e-mail</div>
 </div>
+</section>
+
+<section class="rv">
+<div class="w">
+  <h2>Para quem é</h2>
+  <p>Para quem vê um vídeo do Verdades Reais e pensa: "tá, mas e depois?"</p>
+  <p>Tudo real. Nada de lenda: cada caso traz as fontes.</p>
+</div>
+</section>
+
+<section id="oferta" class="rv">
+<div class="w">
+  <div class="dossie">
+    <p class="rot">Acesso completo</p>
+    <ul>
+      <li>8 casos reais liberados</li>
+      <li>Provas, linha do tempo e fontes de cada um</li>
+      <li>3 perguntas antes do fim e a revelação</li>
+      <li>+1 arquivo novo toda semana no seu e-mail</li>
+      <li>Garantia de 7 dias</li>
+    </ul>
+    <div class="valor">R$ 12,90</div>
+    <p class="mut">Pagamento único. Sem mensalidade.</p>
+    <a class="cta" href="https://pay.cakto.com.br/xa4t4ze_1525145?src=preco" data-lugar="principal-preco">Quero abrir os arquivos</a>
+  </div>
+  <div class="gar"><div class="sete" aria-hidden="true">7</div><div><b>Garantia de 7 dias.</b> Abriu, não gostou, pede o dinheiro de volta dentro de 7 dias. Simples assim.</div></div>
+</div>
+</section>
+
+<section class="rv">
+<div class="w">
+  <h2>Dúvidas</h2>
+  <details><summary>Como recebo?</summary><p>Logo depois do pagamento, chega no seu e-mail o link do Arquivo. Abre no celular, como um app.</p></details>
+  <details><summary>Precisa baixar alguma coisa?</summary><p>Não. Abre no navegador. Se quiser, dá para colocar o ícone na tela inicial.</p></details>
+  <details><summary>As histórias são reais mesmo?</summary><p>Sim. Cada caso tem as fontes no fim, para você conferir com os próprios olhos.</p></details>
+  <details><summary>Tem mensalidade?</summary><p>Não. Você paga uma vez e recebe os casos novos de presente, toda semana, por e-mail.</p></details>
+</div>
+</section>
+
+<section class="rv fecho">
+<div class="w">
+  <h2>O vídeo vai continuar acabando na melhor parte.</h2>
+  <p class="mut">No arquivo, você vai até o fim.</p>
+  <a class="cta" href="https://pay.cakto.com.br/xa4t4ze_1525145?src=fim" data-lugar="principal-fim">Quero abrir os arquivos</a>
+</div>
+</section>
+</main>
+<footer>Verdades Reais · casos reais, com fonte</footer>
+
+<div class="barra" id="barra"><a class="cta" href="https://pay.cakto.com.br/xa4t4ze_1525145?src=fixo" data-lugar="principal-fixo">Quero abrir os arquivos</a></div>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var calmo=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function ev(n){try{clarity("event",n)}catch(e){}}
+
+/* passos presos na rolagem */
+var tls=$$(".tl"),abas=$$(".abas button"),leg=$("#leg"),tri=$("#trilho"),atual=0;
+var T=["<b>Abra o caso.</b> Tudo que não coube em 60 segundos.","<b>Veja as provas.</b> Linha do tempo e fontes reais.","<b>Dê o palpite.</b> 3 perguntas antes do fim.","<b>A revelação.</b> O detalhe que ninguém espera."];
+function passo(i){
+  if(i===atual)return;atual=i;
+  tls.forEach(function(t,j){t.classList.toggle("on",j===i);t.classList.toggle("foi",j<i)});
+  abas.forEach(function(a,j){a.setAttribute("aria-selected",j===i)});
+  leg.innerHTML=T[i];
+}
+abas.forEach(function(a,i){a.addEventListener("click",function(){
+  ev("aba_metodo");
+  if(calmo){passo(i);return}
+  var topo=tri.getBoundingClientRect().top+scrollY,curso=tri.offsetHeight-innerHeight;
+  scrollTo({top:topo+curso*(i+.5)/4,behavior:"smooth"});
+})});
+
+/* teste */
+var caso=$("#caso"),bando=$("#bando");
+for(var k=0;k<100;k++){var p=document.createElement("i");p.style.left=((k*37)%97)+"%";p.style.top=((k*53)%110)+"px";p.style.animationDelay=(k*.014).toFixed(2)+"s";bando.appendChild(p)}
+$$("#caso .ops button").forEach(function(b){b.addEventListener("click",function(){
+  if(caso.classList.contains("feito"))return;
+  var ok=b.hasAttribute("data-certa");
+  if(!ok)b.className="errada";
+  $("#caso [data-certa]").className="certa";
+  $("#veredito").textContent=ok?"VOCÊ ACERTOU":"QUASE";
+  caso.classList.add("feito");ev("teste_respondido");ev(ok?"teste_acertou":"teste_errou");
+})});
+
+/* aparecer ao rolar */
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target)}})},{rootMargin:"0px 0px -6% 0px"});
+  $$(".rv").forEach(function(s){io.observe(s)});
+}else $$(".rv").forEach(function(s){s.classList.add("vis")});
+
+/* capa do meio */
+var trilha=$("#capas"),figs=$$("#capas figure");
+trilha.addEventListener("scroll",function(){
+  var c=trilha.getBoundingClientRect(),m=c.left+c.width/2;
+  figs.forEach(function(f){var r=f.getBoundingClientRect();f.classList.toggle("meio",Math.abs(r.left+r.width/2-m)<r.width/2+4)});
+},{passive:true});
+
+/* rolagem: passos e barra fixa */
+var barra=$("#barra"),ctas=$$("main .cta"),marcas={};
+function rolou(){
+  if(!calmo){
+    var r=tri.getBoundingClientRect(),curso=r.height-innerHeight;
+    passo(Math.max(0,Math.min(3,Math.floor(-r.top/curso*4))));
+  }
+  var visivel=ctas.concat([$(".dossie"),tri]).some(function(e){var b=e.getBoundingClientRect();return b.top<innerHeight&&b.bottom>0});
+  barra.classList.toggle("on",!visivel&&scrollY>innerHeight*.6);
+  var pc=(scrollY+innerHeight)/document.documentElement.scrollHeight*100;
+  [25,50,75,100].forEach(function(m){if(pc>=m-1&&!marcas[m]){marcas[m]=1;ev("rolagem_"+m)}});
+}
+addEventListener("scroll",rolou,{passive:true});addEventListener("resize",rolou);rolou();
+
+document.addEventListener("click",function(e){
+  var a=e.target.closest&&e.target.closest("a[data-lugar]");
+  if(a){ev("checkout_clique");ev("chk-"+a.getAttribute("data-lugar").replace("principal-",""))}
+},true);
+})();
+</script>
 </body>
 </html>
